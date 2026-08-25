@@ -1,0 +1,110 @@
+{
+  "tag": "assisted-echo-t4-prereg-v1c",
+  "grid": {
+    "N": 256,
+    "dx": 1.0
+  },
+  "params": {
+    "D": 1.0,
+    "c": 1.0,
+    "m": 0.5,
+    "m_lap_operator": "spectral",
+    "r": 0.1,
+    "u": 0.0
+  },
+  "dt": 0.02,
+  "steps": 200,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "lambdas": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "ceg_summary": {
+    "0": {
+      "mean": 0.0,
+      "median": 0.0,
+      "n": 12
+    },
+    "0.1": {
+      "mean": 0.012112800263260786,
+      "median": 0.012461511069583863,
+      "n": 12
+    },
+    "0.2": {
+      "mean": 0.023464593864852192,
+      "median": 0.02368762040013732,
+      "n": 12
+    },
+    "0.3": {
+      "mean": 0.03424723208037698,
+      "median": 0.03466439817485138,
+      "n": 12
+    },
+    "0.5": {
+      "mean": 0.053784730526708645,
+      "median": 0.05455216977339637,
+      "n": 12
+    }
+  },
+  "gate_ledger_summary": {
+    "G1_Noether_J": {
+      "failed": 0,
+      "meets_rate": true,
+      "min_pass_rate": 0.8333333333333334,
+      "n": 12,
+      "pass_rate": 1.0,
+      "passed": 12
+    },
+    "G2_H_theorem_M": {
+      "failed": 0,
+      "meets_rate": true,
+      "min_pass_rate": 0.8333333333333334,
+      "n": 12,
+      "pass_rate": 1.0,
+      "passed": 12
+    },
+    "G3_EnergyMatch": {
+      "failed": 0,
+      "meets_rate": true,
+      "min_pass_rate": 0.8333333333333334,
+      "n": 12,
+      "pass_rate": 1.0,
+      "passed": 12
+    },
+    "G4_StrangDefect": {
+      "failed": 0,
+      "meets_rate": true,
+      "min_pass_rate": 0.8333333333333334,
+      "n": 12,
+      "pass_rate": 1.0,
+      "passed": 12
+    },
+    "G5_CEG_Positive": {
+      "failed": 0,
+      "median_max": 0.05455216977339637,
+      "n": 1,
+      "pass_rate": 1.0,
+      "passed": 1,
+      "tol": 0.05
+    }
+  },
+  "published_median_max": 0.05455216977339637,
+  "published_lambda_max": 0.5,
+  "source_artifact_sha256": "9a1917b9035268f0442050b143083b4b180c70567cd3bafa9cc38f82b9c8f1bd"
+}

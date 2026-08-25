@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vdm-ceg"
+version = "0.1.0"
+description = "Standalone interface to the authored VDM Counterfactual Echo Gain assisted-echo research instrument."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE.md"}
+authors = [{name = "Justin K. Lietz"}]
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+keywords = ["CEG", "counterfactual echo gain", "metriplectic", "dynamical systems", "scientific computing"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build>=1.2"]
+
+[project.scripts]
+vdm-ceg = "vdm_ceg.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vdm_ceg = ["data/*", "_research/**/*.py", "_research/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

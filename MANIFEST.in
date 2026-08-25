@@ -1,0 +1,4 @@
+include LICENSE.md
+include SOURCE_PROVENANCE.json
+recursive-include src/vdm_ceg/data *
+recursive-include src/vdm_ceg/_research *.py *.json

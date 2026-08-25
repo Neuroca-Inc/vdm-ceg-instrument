@@ -1,0 +1,133 @@
+{
+  "schema": "vdm.ceg.standalone.source-custody.v1",
+  "source_archive": "VDM-Derivation-code.zip",
+  "policy": "Files listed here are copied byte-for-byte from the supplied VDM Derivation/code source. Standalone package code may wrap them but must not silently alter their scientific behavior.",
+  "files": [
+    {
+      "path": "common/authorization/approval.py",
+      "sha256": "4631eb810cd8426fe50805af27a11ae54f3635d5db6c5790bf76fdb52041f43b",
+      "source_path": "Derivation/code/common/authorization/approval.py",
+      "source_provenance_sha256": "4631eb810cd8426fe50805af27a11ae54f3635d5db6c5790bf76fdb52041f43b",
+      "size": 41761
+    },
+    {
+      "path": "common/io_paths.py",
+      "sha256": "90502bbf80b3075148935054b4490aa4b1662f8760c90f40004246a1f15d23c7",
+      "source_path": "Derivation/code/common/io_paths.py",
+      "source_provenance_sha256": "90502bbf80b3075148935054b4490aa4b1662f8760c90f40004246a1f15d23c7",
+      "size": 6268
+    },
+    {
+      "path": "common/plotting/assisted_echo_plots.py",
+      "sha256": "17b5904832303e83a46424ace0ab60ff65b0b3703d8a17001c15acb75acb4665",
+      "source_path": "Derivation/code/common/plotting/assisted_echo_plots.py",
+      "source_provenance_sha256": "17b5904832303e83a46424ace0ab60ff65b0b3703d8a17001c15acb75acb4665",
+      "size": 36514
+    },
+    {
+      "path": "common/plotting/core.py",
+      "sha256": "30f99aec8d75879e7dccc2c84e31a9666aceb11f4294851ca3e9cddbe0f83fea",
+      "source_path": "Derivation/code/common/plotting/core.py",
+      "source_provenance_sha256": "30f99aec8d75879e7dccc2c84e31a9666aceb11f4294851ca3e9cddbe0f83fea",
+      "size": 1663
+    },
+    {
+      "path": "physics/metriplectic/assisted_echo.py",
+      "sha256": "1e1c739e9463e709b1c7fb377bd95de58ef71f8e243004e5e63aad9e0c1ffaaf",
+      "source_path": "Derivation/code/physics/metriplectic/assisted_echo.py",
+      "source_provenance_sha256": "1e1c739e9463e709b1c7fb377bd95de58ef71f8e243004e5e63aad9e0c1ffaaf",
+      "size": 48167
+    },
+    {
+      "path": "physics/metriplectic/compose.py",
+      "sha256": "45a01fd4b190bcd4e9aa6d094333b82bdb10c35aee04f0f1f47d24e7e427a33c",
+      "source_path": "Derivation/code/physics/metriplectic/compose.py",
+      "source_provenance_sha256": "45a01fd4b190bcd4e9aa6d094333b82bdb10c35aee04f0f1f47d24e7e427a33c",
+      "size": 4581
+    },
+    {
+      "path": "physics/metriplectic/echo_gates.py",
+      "sha256": "c8649a84796c7058889b3c1730b04eb23dd3e745c971b373b3d1925efe73c27f",
+      "source_path": "Derivation/code/physics/metriplectic/echo_gates.py",
+      "source_provenance_sha256": "c8649a84796c7058889b3c1730b04eb23dd3e745c971b373b3d1925efe73c27f",
+      "size": 1048
+    },
+    {
+      "path": "physics/metriplectic/echo_metrics.py",
+      "sha256": "ea79cf21002f3a5f411588c32d65cf6f08d78567bb3627c4d0284b1e96f8c768",
+      "source_path": "Derivation/code/physics/metriplectic/echo_metrics.py",
+      "source_provenance_sha256": "ea79cf21002f3a5f411588c32d65cf6f08d78567bb3627c4d0284b1e96f8c768",
+      "size": 750
+    },
+    {
+      "path": "physics/metriplectic/j_step.py",
+      "sha256": "42f029e50b8a6da1946e6f30a8f17ee57dfcecba8c499e7481efb5b24cd96b22",
+      "source_path": "Derivation/code/physics/metriplectic/j_step.py",
+      "source_provenance_sha256": "42f029e50b8a6da1946e6f30a8f17ee57dfcecba8c499e7481efb5b24cd96b22",
+      "size": 1889
+    },
+    {
+      "path": "physics/metriplectic/kg_noether.py",
+      "sha256": "8be6a6987c3cac257aac47cbc5b0c59b4f1682a571cc82f45f5e4ffe6d8fb543",
+      "source_path": "Derivation/code/physics/metriplectic/kg_noether.py",
+      "source_provenance_sha256": "8be6a6987c3cac257aac47cbc5b0c59b4f1682a571cc82f45f5e4ffe6d8fb543",
+      "size": 11549
+    },
+    {
+      "path": "physics/metriplectic/kg_ops.py",
+      "sha256": "f81dbabbf8e34ff44c434b148f000668731eb892693f2808c969144e7b9f21ef",
+      "source_path": "Derivation/code/physics/metriplectic/kg_ops.py",
+      "source_provenance_sha256": "f81dbabbf8e34ff44c434b148f000668731eb892693f2808c969144e7b9f21ef",
+      "size": 1733
+    },
+    {
+      "path": "physics/rd_conservation/run_rd_conservation.py",
+      "sha256": "4dd2d1f2bd03b78a00e8c0eda408c4ce6727372ee30a853355e6bc1161bb1935",
+      "source_path": "Derivation/code/physics/rd_conservation/run_rd_conservation.py",
+      "source_provenance_sha256": "4dd2d1f2bd03b78a00e8c0eda408c4ce6727372ee30a853355e6bc1161bb1935",
+      "size": 39545
+    },
+    {
+      "path": "physics/reaction_diffusion/reaction_exact.py",
+      "sha256": "0c8d93c2ee24d0884b855651b8bceb557c46b8d2d1accaae4187c866e3a4483b",
+      "source_path": "Derivation/code/physics/reaction_diffusion/reaction_exact.py",
+      "source_provenance_sha256": "0c8d93c2ee24d0884b855651b8bceb557c46b8d2d1accaae4187c866e3a4483b",
+      "size": 4392
+    },
+    {
+      "path": "physics/metriplectic/APPROVAL.CEG.json",
+      "sha256": "4d114d23eb391945c3eea2bb07fdde18256ac7aa06975c1e6c0ed3755be8416c",
+      "source_path": "Derivation/code/physics/metriplectic/APPROVAL.CEG.json",
+      "source_provenance_sha256": "4d114d23eb391945c3eea2bb07fdde18256ac7aa06975c1e6c0ed3755be8416c",
+      "size": 1613
+    },
+    {
+      "path": "physics/metriplectic/PRE-REGISTRATION.assisted-echo-t4-prereg-v1c.json",
+      "sha256": "b09d7feb9ec05e135807e644deb5dd5608d2a839b433c56c425a460f087ba4d0",
+      "source_path": "Derivation/code/physics/metriplectic/PRE-REGISTRATION.assisted-echo-t4-prereg-v1c.json",
+      "source_provenance_sha256": "b09d7feb9ec05e135807e644deb5dd5608d2a839b433c56c425a460f087ba4d0",
+      "size": 697
+    },
+    {
+      "path": "physics/metriplectic/schemas/assisted-echo-t4-prereg-v1c.schema.json",
+      "sha256": "2ed63fbcc1ceff5f470a900fbe1fcc4802b9c957e1ec66b00ce65cda99c3cbfa",
+      "source_path": "Derivation/code/physics/metriplectic/schemas/assisted-echo-t4-prereg-v1c.schema.json",
+      "source_provenance_sha256": "2ed63fbcc1ceff5f470a900fbe1fcc4802b9c957e1ec66b00ce65cda99c3cbfa",
+      "size": 280
+    },
+    {
+      "path": "physics/metriplectic/schemas/echo_artifacts-v1.schema.json",
+      "sha256": "1cfaf242067c34878944afd650b43c14008c2ed34b84fd60cf0402dcea5972d3",
+      "source_path": "Derivation/code/physics/metriplectic/schemas/echo_artifacts-v1.schema.json",
+      "source_provenance_sha256": "1cfaf242067c34878944afd650b43c14008c2ed34b84fd60cf0402dcea5972d3",
+      "size": 944
+    },
+    {
+      "path": "physics/metriplectic/specs/assisted_echo.v1c.json",
+      "sha256": "1fb6bae4bcbac192ec464c017cc4896a5a573805c6a685b555b4034fc011feb2",
+      "source_path": "Derivation/code/physics/metriplectic/specs/assisted_echo.v1c.json",
+      "source_provenance_sha256": "1fb6bae4bcbac192ec464c017cc4896a5a573805c6a685b555b4034fc011feb2",
+      "size": 303
+    }
+  ]
+}
