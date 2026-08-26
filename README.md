@@ -1,4 +1,6 @@
-# VDM Counterfactual Echo Gain (CEG) Instrument
+![Void Dynamics Model Counterfactual Echo Gain (CEG) Instrument Banner](/assets/vdm-ceg-banner.png)
+
+## VDM Counterfactual Echo Gain (CEG) Instrument
 
 An installable interface to the **authored metriplectic assisted-echo instrument used for the published CEG experiment**, with the original numerical runner, metric, gates, preregistered specification, and source provenance preserved inside the package.
 
@@ -8,9 +10,9 @@ An installable interface to the **authored metriplectic assisted-echo instrument
 
 The published experiment asks whether model-aware assistance during an echo/reversal phase improves recovery relative to an **energy-matched model-blind baseline**. Its observable is
 
-\[
+$$
 \mathrm{CEG}=\frac{E_{\mathrm{baseline}}-E_{\mathrm{assisted}}}{E_{\mathrm{baseline}}}.
-\]
+$$
 
 The claim is conditional on the same instrument gates used in the research:
 
@@ -54,14 +56,6 @@ vdm-ceg run my_ceg_spec.json --out ./ceg-output
 ```
 
 Outputs include the full JSON result ledger, CEG summary CSV, per-step telemetry CSV, and the original figure pack when plotting succeeds.
-
-## Next research direction: scale the assistance
-
-The published sweep ended at `lambda = 0.5` because it was designed as a controlled equal-work test of whether model-aware direction improved recovery. That endpoint is not a hard limit in the runner.
-
-Scaling `lambda` beyond the preregistered range is now an **active follow-on research direction**. Reviewers can copy the published spec, widen the lambda grid, and run the same instrument themselves.
-
-See **[docs/ASSISTANCE_SCALING.md](docs/ASSISTANCE_SCALING.md)** for the exact scaling law, interpretation cautions, a ready-to-run wider sweep, and the questions currently being investigated.
 
 ## Reproduce the published configuration
 
