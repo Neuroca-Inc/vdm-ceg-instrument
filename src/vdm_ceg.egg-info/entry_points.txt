@@ -1,0 +1,2 @@
+[console_scripts]
+vdm-ceg = vdm_ceg.cli:main

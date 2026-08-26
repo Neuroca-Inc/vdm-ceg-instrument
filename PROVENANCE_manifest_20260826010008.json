@@ -1,0 +1,290 @@
+{
+  "excludes": {
+    "dirs": [
+      ".cache",
+      ".git",
+      ".idea",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".venv",
+      ".vscode",
+      "VDM_Nexus/build",
+      "__pycache__",
+      "build",
+      "dist",
+      "node_modules",
+      "out",
+      "venv"
+    ],
+    "file_name_patterns": [
+      "PROVENANCE_manifest_*.json",
+      "*_PROVENANCE_manifest_*.json"
+    ],
+    "file_suffixes": [
+      ".dll",
+      ".dylib",
+      ".exe",
+      ".o",
+      ".obj",
+      ".pdb",
+      ".pyc",
+      ".pyo",
+      ".so"
+    ]
+  },
+  "file_count": 49,
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "961d4f2fa91a97d1e8891c3b229f8d8326d4a7a7dfac24c43ef42ae6b987da11",
+      "size": 15268
+    },
+    {
+      "path": "MANIFEST.in",
+      "sha256": "a3ef73ad4d4eebcb4e77aff1a6ecbcae08c40b0e217276f32f19b1ab3222dc6b",
+      "size": 139
+    },
+    {
+      "path": "README.md",
+      "sha256": "a5658bd613ff99d7366c62a28eb1f25a58dd2b8cb3c2af7f6ada17675c397778",
+      "size": 4309
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "sha256": "37fc54d90810934ad696b5b326e2ec66d2e89bb39f19c3e74428c8070ae85d31",
+      "size": 6734
+    },
+    {
+      "path": "assets/vdm-ceg-banner.png",
+      "sha256": "fd603f8b79f95fbaceaf196574ccdb93c0c7d8541afddbb4866e137756c4e643",
+      "size": 1710789
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "9c3e871b47f2792b3e71d2962bb24fc15d5053f2d924c6b2afd5fe23f4c76837",
+      "size": 933
+    },
+    {
+      "path": "src/vdm_ceg/__init__.py",
+      "sha256": "11741318049b096a83232d9738295e54fb79839bfb7b67bd01566c83fafe7fb1",
+      "size": 343
+    },
+    {
+      "path": "src/vdm_ceg/__main__.py",
+      "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+      "size": 30
+    },
+    {
+      "path": "src/vdm_ceg/_bridge.py",
+      "sha256": "6e965681f942ccd136d83b78ba99f0925c22c07ff1502b7837cbb30964e2ac01",
+      "size": 545
+    },
+    {
+      "path": "src/vdm_ceg/_research/common/authorization/approval.py",
+      "sha256": "4631eb810cd8426fe50805af27a11ae54f3635d5db6c5790bf76fdb52041f43b",
+      "size": 41761
+    },
+    {
+      "path": "src/vdm_ceg/_research/common/io_paths.py",
+      "sha256": "90502bbf80b3075148935054b4490aa4b1662f8760c90f40004246a1f15d23c7",
+      "size": 6268
+    },
+    {
+      "path": "src/vdm_ceg/_research/common/plotting/assisted_echo_plots.py",
+      "sha256": "17b5904832303e83a46424ace0ab60ff65b0b3703d8a17001c15acb75acb4665",
+      "size": 36514
+    },
+    {
+      "path": "src/vdm_ceg/_research/common/plotting/core.py",
+      "sha256": "30f99aec8d75879e7dccc2c84e31a9666aceb11f4294851ca3e9cddbe0f83fea",
+      "size": 1663
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/APPROVAL.CEG.json",
+      "sha256": "4d114d23eb391945c3eea2bb07fdde18256ac7aa06975c1e6c0ed3755be8416c",
+      "size": 1613
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/PRE-REGISTRATION.assisted-echo-t4-prereg-v1c.json",
+      "sha256": "b09d7feb9ec05e135807e644deb5dd5608d2a839b433c56c425a460f087ba4d0",
+      "size": 697
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/assisted_echo.py",
+      "sha256": "1e1c739e9463e709b1c7fb377bd95de58ef71f8e243004e5e63aad9e0c1ffaaf",
+      "size": 48167
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/compose.py",
+      "sha256": "45a01fd4b190bcd4e9aa6d094333b82bdb10c35aee04f0f1f47d24e7e427a33c",
+      "size": 4581
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/echo_gates.py",
+      "sha256": "c8649a84796c7058889b3c1730b04eb23dd3e745c971b373b3d1925efe73c27f",
+      "size": 1048
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/echo_metrics.py",
+      "sha256": "ea79cf21002f3a5f411588c32d65cf6f08d78567bb3627c4d0284b1e96f8c768",
+      "size": 750
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/j_step.py",
+      "sha256": "42f029e50b8a6da1946e6f30a8f17ee57dfcecba8c499e7481efb5b24cd96b22",
+      "size": 1889
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/kg_noether.py",
+      "sha256": "8be6a6987c3cac257aac47cbc5b0c59b4f1682a571cc82f45f5e4ffe6d8fb543",
+      "size": 11549
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/kg_ops.py",
+      "sha256": "f81dbabbf8e34ff44c434b148f000668731eb892693f2808c969144e7b9f21ef",
+      "size": 1733
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/schemas/assisted-echo-t4-prereg-v1c.schema.json",
+      "sha256": "2ed63fbcc1ceff5f470a900fbe1fcc4802b9c957e1ec66b00ce65cda99c3cbfa",
+      "size": 280
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/schemas/echo_artifacts-v1.schema.json",
+      "sha256": "1cfaf242067c34878944afd650b43c14008c2ed34b84fd60cf0402dcea5972d3",
+      "size": 944
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/metriplectic/specs/assisted_echo.v1c.json",
+      "sha256": "1fb6bae4bcbac192ec464c017cc4896a5a573805c6a685b555b4034fc011feb2",
+      "size": 303
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/rd_conservation/run_rd_conservation.py",
+      "sha256": "4dd2d1f2bd03b78a00e8c0eda408c4ce6727372ee30a853355e6bc1161bb1935",
+      "size": 39545
+    },
+    {
+      "path": "src/vdm_ceg/_research/physics/reaction_diffusion/reaction_exact.py",
+      "sha256": "0c8d93c2ee24d0884b855651b8bceb557c46b8d2d1accaae4187c866e3a4483b",
+      "size": 4392
+    },
+    {
+      "path": "src/vdm_ceg/api.py",
+      "sha256": "652d3d60a4279bf3d6d4f3051db42d3a36a97e631c894d9002520673ef843a0a",
+      "size": 4515
+    },
+    {
+      "path": "src/vdm_ceg/cli.py",
+      "sha256": "fae746316a729345119b32b2e6b3be7b8feb56e53c08143c271a3b781fba7e81",
+      "size": 4664
+    },
+    {
+      "path": "src/vdm_ceg/data/T4_PROPOSAL_CEG_Metriplectic_Assisted-Echo_Experiment.md",
+      "sha256": "5cb1dbf2cabc2ee17a97a4424555ab8e63c4687d1d35dc949096c20b8b3bef83",
+      "size": 16187
+    },
+    {
+      "path": "src/vdm_ceg/data/T4_RESULTS_CEG_Metriplectic_Assisted-Echo_Experiment.md",
+      "sha256": "b852ad4f8a5ca0ef5c85db6fb4cd6c6ddf6d9e0a364b91f92c852e640c8a8bf7",
+      "size": 9365
+    },
+    {
+      "path": "src/vdm_ceg/data/published_reference.json",
+      "sha256": "9ef9e0adfc640903d782b90b18011b4eb8c33c367ed01f8100f7700aa8a7cc96",
+      "size": 2010
+    },
+    {
+      "path": "src/vdm_ceg/data/source_provenance.json",
+      "sha256": "37fc54d90810934ad696b5b326e2ec66d2e89bb39f19c3e74428c8070ae85d31",
+      "size": 6734
+    },
+    {
+      "path": "src/vdm_ceg/provenance.py",
+      "sha256": "6192e8dd3e18211307550946c0617bc66e0812c7052c1a80235a27fc2427dff1",
+      "size": 1464
+    },
+    {
+      "path": "src/vdm_ceg/reference.py",
+      "sha256": "e7860ecf93f1196d6f352d44633c803f441d89fcc2a0d1bf49dd576cfa59841c",
+      "size": 246
+    },
+    {
+      "path": "src/vdm_ceg/specs.py",
+      "sha256": "359644ea7a0ba200f410cf0b5a7782aeaa4fc29d183233afcc8bb87dd6050128",
+      "size": 914
+    },
+    {
+      "path": "tests/test_package.py",
+      "sha256": "b7a32d667b04139729c4fad690c3a6e9d1efd2b8351529a7daa3ad6724de8761",
+      "size": 1034
+    },
+    {
+      "path": "docs/ASSISTANCE_SCALING.md",
+      "sha256": "aa5df133859280bd82a6c24166a29653ce1056d12fa7016bac882ac6382c29dc",
+      "size": 7951
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/PKG-INFO",
+      "sha256": "2e07a7dea844fe01e8419a17c396e437fdbaedb11026d5e5e6c207ca5fe0c2b2",
+      "size": 21616
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/SOURCES.txt",
+      "sha256": "4f1f673f74e0de633c9d1f696c95542e8dac0eac1ccf3540d906fcae8c4d333d",
+      "size": 1844
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/dependency_links.txt",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "size": 1
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/entry_points.txt",
+      "sha256": "38bd3316b255206ff1631e3a4e5b6ac88a625751366c28f7ada15a5857b1f9a2",
+      "size": 45
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/requires.txt",
+      "sha256": "82a7ac3cbcc7b2f86c50c321c1d2871ffd8475a1c4be3d73f3f7693bbcdee934",
+      "size": 56
+    },
+    {
+      "path": "src/vdm_ceg.egg-info/top_level.txt",
+      "sha256": "a5faa0100440e853a4dc41fe2851bf5f41a25f36307dce3aa121fb812761cf2d",
+      "size": 8
+    },
+    {
+      "path": "technical_info.txt",
+      "sha256": "02ea9866b1f7c30953771d844173ab6828d3a7e7395a7806664e7fb56d2c417f",
+      "size": 249
+    },
+    {
+      "path": "review_notes.txt",
+      "sha256": "5eaa09df4a8d48ec61bc7d4e86196859fc55427d4e06cadd9a5bc46e882ff8c3",
+      "size": 918
+    },
+    {
+      "path": "table_of_contents.txt",
+      "sha256": "f55df8863ccb77e0e5bcdad1271441405a05e630240d73eb96722f7807ace9ab",
+      "size": 3309
+    },
+    {
+      "path": "how_to_contribute.txt",
+      "sha256": "bfc2f3d41697e6de262c23c306150c3e55bc538567d02dcba7cf69a2650b0634",
+      "size": 2262
+    },
+    {
+      "path": "LICENSE.md",
+      "sha256": "961d4f2fa91a97d1e8891c3b229f8d8326d4a7a7dfac24c43ef42ae6b987da11",
+      "size": 15268
+    }
+  ],
+  "generated_utc": "2026-08-26T01:00:08.681552Z",
+  "git_commit": "b340137cf1f26b1fdd143a72ab2959bcc9067522",
+  "git_dirty": true,
+  "repo_root": "/media/justin/IronWolf/git/VDM-CEG-Instrument",
+  "schema": "vdm.provenance.manifest.v1",
+  "total_bytes": 2043447,
+  "tree_hash": "fddb618be435a442eeade98544f9433134529a6cde308353ec89c150528eb485"
+}
